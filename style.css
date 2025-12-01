@@ -1,0 +1,213 @@
+/* ====== GENERAL TYPOGRAPHY ====== */
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Times New Roman", serif;
+  line-height: 1.6;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-size: 1rem;
+  color: #000000;
+}
+
+/* ====== HEADINGS ====== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 3rem;
+  border-bottom: 3px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 0.3rem;
+}
+
+h3 {
+  font-size: 2rem;
+}
+
+/* ====== PARAGRAPHS & LINKS ====== */
+
+p {
+  font-size: 1.4rem;
+  margin: 1.5rem 0;
+}
+
+a {
+  color: #0078D4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ====== CODE BLOCKS ====== */
+
+pre,
+code {
+  font-family: "Cascadia Mono", monospace;
+  font-size: 1.2rem;
+}
+
+pre {
+  background: #FFFFFF;
+  color: #000000;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
+code {
+  background: #F4F4F4;
+  color: #A31515;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* ====== BLOCKQUOTE ====== */
+
+blockquote {
+  color: #000000;
+  border-left: 6px solid #007ACC;
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+  background: #F4F4F4;
+  border-radius: 4px;
+}
+
+/* ====== LISTS ====== */
+ul,
+ol {
+  margin: 0;
+  padding-left: 0.5rem;
+}
+
+li {
+  margin: 0.4rem 0;
+  padding-left: 0.2cm;
+  text-indent: -0.2cm;
+  font-size: 1.4rem;
+}
+
+ul li,
+ol li {
+  margin-left: 0.2cm;
+}
+
+/* ====== TABLES ====== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 0.6rem 0.8rem;
+}
+
+th {
+  background: #f0f0f0;
+  font-weight: bold;
+}
+
+/* ====== IMAGES ====== */
+
+img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin: 1rem 0;
+}
+
+/* ====== HORIZONTAL RULE ====== */
+
+hr {
+  border: none;
+  border-bottom: 1px solid #000000;
+  margin: 2rem 0;
+}
+
+/* ====== SYNTAX HIGHLIGHTING ====== */
+
+.hljs-keyword {
+  color: #0000FF !important;
+}
+
+.hljs-title,
+.hljs-title.class_,
+.hljs-class {
+  color: #000000 !important;
+}
+
+.hljs-function {
+  color: #000000 !important;
+}
+
+.hljs-variable {
+  color: #000000 !important;
+}
+
+.hljs-params {
+  color: #000000 !important;
+}
+
+.hljs-string {
+  color: #A31515 !important;
+}
+
+.hljs-number,
+.hljs-symbol,
+.hljs-constant {
+  color: #098658 !important;
+}
+
+.hljs-type {
+  color: #0000FF !important;
+}
+
+.hljs-tag,
+.hljs-name,
+.hljs-meta {
+  color: #0000FF !important;
+}
+
+.hljs-comment {
+  color: #008000 !important;
+  font-style: normal !important;
+}
+
+.hljs-literal {
+  color: #0000FF !important;
+}
+
+/* ====== KATEX MATH ====== */
+
+.katex {
+  font-size: 1.5rem;
+}
+
+.katex-display {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
